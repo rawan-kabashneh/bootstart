@@ -1,0 +1,32 @@
+.navbar
+{
+    background-color: rgb(48, 62, 74);
+    color:azure;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    text-transform: capitalize;
+
+}
+.list
+{
+   list-style-type: none;
+    display: flex;
+    gap:10px;
+    justify-content: space-between;
+    text-transform: uppercase;
+
+}
+.list a
+{
+    color:azure;
+    text-decoration: none;
+
+}
+.list a:hover
+{
+    background-color: rgb(98, 230, 149);
+    padding: 20px;
+    border-radius: 10px;
+}

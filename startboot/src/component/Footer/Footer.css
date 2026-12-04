@@ -1,0 +1,36 @@
+.footer
+{
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+    text-align: center;
+    padding: 10px;
+    text-transform: capitalize;
+    font-weight: bold;
+    background-color: rgb(48, 62, 74);
+    color: azure;
+
+}
+
+.imglink
+{
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+    
+}
+ .imglink img
+{
+    width:50px
+}
+.SBootstrap
+{
+    color:rgb(182, 236, 100);
+    text-decoration: none;
+  
+}
+.SBootstrap:hover
+{
+    color:rgb(109, 161, 30);
+
+}
